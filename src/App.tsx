@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { 
   GraduationCap, 
   Sparkles, 
@@ -1428,6 +1429,7 @@ export default function App() {
         )}
       </AnimatePresence>
 
+      <SpeedInsights />
     </div>
   );
 }
