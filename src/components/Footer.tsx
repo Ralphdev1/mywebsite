@@ -137,6 +137,10 @@ export default function Footer({ currentLang, onNavigate }: FooterProps) {
           <div className="flex flex-col sm:flex-row items-center gap-2 text-center sm:text-left">
             <span>&copy; {currentYear} Form Six Helper TZ. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-705">|</span>
+            <span className="text-slate-300 font-semibold">
+              Powered by Sam, and developed by Řalph
+            </span>
+            <span className="hidden sm:inline text-slate-705">|</span>
             <span className="text-slate-400 font-medium">
               {currentLang === 'sw' 
                 ? 'Utulivu na upendo kwa wahitimu wote Tanzania 🇹🇿' 
